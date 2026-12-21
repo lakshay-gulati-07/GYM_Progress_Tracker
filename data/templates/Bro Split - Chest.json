@@ -1,0 +1,26 @@
+{
+    "name": "Bro Split - Chest",
+    "description": "International Chest Day.",
+    "exercises": [
+        {
+            "name": "Barbell Bench Press",
+            "target_sets": 4,
+            "target_reps": "8-10"
+        },
+        {
+            "name": "Incline DB Press",
+            "target_sets": 3,
+            "target_reps": "10-12"
+        },
+        {
+            "name": "Chest Flys",
+            "target_sets": 3,
+            "target_reps": "12-15"
+        },
+        {
+            "name": "Dips",
+            "target_sets": 3,
+            "target_reps": "Failure"
+        }
+    ]
+}

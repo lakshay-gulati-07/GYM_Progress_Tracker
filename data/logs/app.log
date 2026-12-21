@@ -1,0 +1,20 @@
+2026-06-16 00:47:43,042 - utils.logger - INFO - Logging initialized.
+2026-06-16 00:47:43,210 - controllers.template_controller - INFO - No templates found. Seeding predefined templates...
+2026-06-16 00:47:43,210 - controllers.template_controller - INFO - Template 'Push Day (PPL)' saved successfully.
+2026-06-16 00:47:43,210 - controllers.template_controller - INFO - Template 'Pull Day (PPL)' saved successfully.
+2026-06-16 00:47:43,210 - controllers.template_controller - INFO - Template 'Leg Day (PPL)' saved successfully.
+2026-06-16 00:47:43,210 - controllers.template_controller - INFO - Template 'Bro Split - Chest' saved successfully.
+2026-06-16 00:47:43,210 - controllers.template_controller - INFO - Template 'Full Body Routine' saved successfully.
+2026-06-16 01:20:54,142 - utils.logger - INFO - Logging initialized.
+2026-06-16 01:20:54,361 - utils.state_manager - INFO - StateManager initialized.
+2026-06-16 01:25:46,120 - utils.logger - INFO - Logging initialized.
+2026-06-16 01:25:46,293 - utils.state_manager - INFO - StateManager initialized.
+2026-06-16 01:25:59,029 - controllers.user_controller - INFO - User 'Lakshay' created successfully.
+2026-06-16 01:25:59,033 - controllers.user_controller - INFO - Active user set to 'Lakshay'.
+2026-06-16 01:25:59,033 - utils.state_manager - INFO - State updated: User set to Lakshay
+2026-06-16 01:26:44,056 - controllers.user_controller - INFO - Active user set to ''.
+2026-06-16 01:26:44,057 - utils.state_manager - INFO - State updated: User set to 
+2026-06-16 01:26:45,774 - controllers.user_controller - INFO - Active user set to 'Lakshay'.
+2026-06-16 01:26:45,774 - utils.state_manager - INFO - State updated: User set to Lakshay
+2026-12-22 00:17:35,055 - utils.logger - INFO - Logging initialized.
+2026-12-22 00:17:35,603 - utils.state_manager - INFO - StateManager initialized.

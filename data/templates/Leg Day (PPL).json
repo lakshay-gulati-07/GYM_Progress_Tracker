@@ -1,0 +1,31 @@
+{
+    "name": "Leg Day (PPL)",
+    "description": "Focus on Quads, Hamstrings, and Calves.",
+    "exercises": [
+        {
+            "name": "Squats",
+            "target_sets": 3,
+            "target_reps": "8-12"
+        },
+        {
+            "name": "Leg Press",
+            "target_sets": 3,
+            "target_reps": "10-15"
+        },
+        {
+            "name": "Leg Curls",
+            "target_sets": 3,
+            "target_reps": "12-15"
+        },
+        {
+            "name": "Leg Extensions",
+            "target_sets": 3,
+            "target_reps": "12-15"
+        },
+        {
+            "name": "Calf Raises",
+            "target_sets": 4,
+            "target_reps": "15-20"
+        }
+    ]
+}

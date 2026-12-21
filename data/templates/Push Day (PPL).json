@@ -1,0 +1,31 @@
+{
+    "name": "Push Day (PPL)",
+    "description": "Focus on Chest, Shoulders, and Triceps.",
+    "exercises": [
+        {
+            "name": "Bench Press",
+            "target_sets": 3,
+            "target_reps": "8-12"
+        },
+        {
+            "name": "Overhead Press",
+            "target_sets": 3,
+            "target_reps": "8-12"
+        },
+        {
+            "name": "Incline Dumbbell Press",
+            "target_sets": 3,
+            "target_reps": "10-15"
+        },
+        {
+            "name": "Lateral Raises",
+            "target_sets": 4,
+            "target_reps": "15-20"
+        },
+        {
+            "name": "Tricep Pushdowns",
+            "target_sets": 3,
+            "target_reps": "12-15"
+        }
+    ]
+}

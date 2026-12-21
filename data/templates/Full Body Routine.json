@@ -1,0 +1,31 @@
+{
+    "name": "Full Body Routine",
+    "description": "3-day full body split for general fitness.",
+    "exercises": [
+        {
+            "name": "Squats",
+            "target_sets": 3,
+            "target_reps": "8-12"
+        },
+        {
+            "name": "Bench Press",
+            "target_sets": 3,
+            "target_reps": "8-12"
+        },
+        {
+            "name": "Rows",
+            "target_sets": 3,
+            "target_reps": "8-12"
+        },
+        {
+            "name": "Overhead Press",
+            "target_sets": 3,
+            "target_reps": "8-12"
+        },
+        {
+            "name": "Plank",
+            "target_sets": 3,
+            "target_reps": "60s"
+        }
+    ]
+}

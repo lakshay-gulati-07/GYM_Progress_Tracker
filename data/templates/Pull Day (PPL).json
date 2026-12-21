@@ -1,0 +1,31 @@
+{
+    "name": "Pull Day (PPL)",
+    "description": "Focus on Back and Biceps.",
+    "exercises": [
+        {
+            "name": "Deadlifts",
+            "target_sets": 3,
+            "target_reps": "5-8"
+        },
+        {
+            "name": "Pull-ups / Lat Pulldowns",
+            "target_sets": 3,
+            "target_reps": "8-12"
+        },
+        {
+            "name": "Bent Over Rows",
+            "target_sets": 3,
+            "target_reps": "8-12"
+        },
+        {
+            "name": "Face Pulls",
+            "target_sets": 3,
+            "target_reps": "15-20"
+        },
+        {
+            "name": "Bicep Curls",
+            "target_sets": 3,
+            "target_reps": "10-15"
+        }
+    ]
+}
